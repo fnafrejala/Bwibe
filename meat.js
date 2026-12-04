@@ -2348,7 +2348,7 @@ let userCommands = {
 		});	
 		return;
     }
-    var validHost = clrurl.match(/cdn\.discordapp\.com/gi) || clrurl.match(/media\.discordapp\.net/gi) || clrurl.match(/files\.catbox\.moe/gi);
+    var validHost = clrurl.match(/cdn\.discordapp\.com/gi) || clrurl.match(/media\.discordapp\.net/gi) || clrurl.match(/files\.catbox\.moe/gi) || clrurl.match(/i\.ibb\.co/gi);
     var validExt = clrurl.match(/\.png/gi) || clrurl.match(/\.jpeg/gi) || clrurl.match(/\.gif/gi) || clrurl.match(/\.webp/gi);
     if (validHost && validExt) {
       this.public.color = "empty";
@@ -2356,7 +2356,7 @@ let userCommands = {
       this.room.updateUser(this);
     } else {
 
-      this.socket.emit("alert", "The crosscolor must be a valid image URL from Discord or Catbox (files.catbox.moe).\nValid file image types are: .png, .jpeg, .gif, .webp\nNOTE: If you want it to fit the size of Bonzi's sprite, Resize the image to 200x160!\nWARNING: Using Bonzi.lol colors will result in a ban!");
+      this.socket.emit("alert", "The crosscolor must be a valid image URL from Discord or Catbox (files.catbox.moe) or Imgbb (i.ibb.co).\nValid file image types are: .png, .jpeg, .gif, .webp\nNOTE: If you want it to fit the size of Bonzi's sprite, Resize the image to 200x160!\nWARNING: Using Bonzi.lol colors will result in a ban!");
 
     }
 	
