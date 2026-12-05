@@ -4993,7 +4993,7 @@ window.onload = function () {
           crosscolor: {
             name: "Custom Crosscolor (Catbox/Imgbb/Discord)",
             callback: function() {
-              var url = prompt("Enter a Catbox or Discord image URL for your crosscolor:\n\nSupported hosts: files.catbox.moe, cdn.discordapp.com, media.discordapp.net, i.ibb.co\nSupported types: .png, .jpeg, .gif, .webp\n\nTip: Resize to 200x160 to fit Bonzi's sprite size!");
+              var url = prompt("Enter a Catbox or Discord or Imgbb image URL for your crosscolor:\n\nSupported hosts: files.catbox.moe, cdn.discordapp.com, media.discordapp.net, i.ibb.co\nSupported types: .png, .jpeg, .gif, .webp\n\nTip: Resize to 200x160 to fit Bonzi's sprite size!");
               if (url) socket.emit("command", { list: ["crosscolor", url] });
             },
           },
