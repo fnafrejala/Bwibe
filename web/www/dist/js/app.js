@@ -2461,13 +2461,16 @@ var Bonzi = (function () {
 			[{ type: "text", text: "{NAME} begged me for another joke, let's fucking tell it." }],
             [{ type: "text", text: "Prepare for the another worst joke." }],
 			[
-                { type: "text", text: "Prepare for something Fune, Seamus And Kadshit never heard of, {NAME}" },
+                { type: "text", text: "Prepare for something dumbnuts never heard of, {NAME}" },
                 { type: "anim", anim: "praise_fwd", ticks: 15 },
                 { type: "text", text: "LIFE!" },
                 { type: "anim", anim: "praise_back", ticks: 15 }
             ],
 			[
-                { type: "text", text: "Time to make fun of Fune, Seamus And Kadshit." }
+                { type: "text", text: "Time to make fun Like Absolute Shit." }
+            ],
+			[
+                { type: "text", text: "Another Day, Another Joke." }
             ],
         ],
 		   event_list_joke2_mid: [
