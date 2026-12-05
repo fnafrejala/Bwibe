@@ -232,7 +232,7 @@ var Bonzi = (function () {
 										},
 									},
 									owo: {
-										name: "Notice Bulge",
+										name: "Ground Them",
 										callback: function () {
 											if (!_this2.userPublic.color_cross.match(/gffgfghjghj/g)) {
 												socket.emit("command", { list: ["owo", _this2.userPublic.name] });
@@ -240,7 +240,7 @@ var Bonzi = (function () {
 										},
 									},
 									uwu: {
-										name: "Notice Bulge 2",
+										name: "Call a Stupid Bitch",
 										callback: function () {
 											if (!_this2.userPublic.color_cross.match(/gffgfghjghj/g)) {
 												socket.emit("command", { list: ["uwu", _this2.userPublic.name] });
@@ -1358,8 +1358,8 @@ var Bonzi = (function () {
 					key: "owo",
                     value: function (target, data) {
                         this.runSingleEvent([
-                            { type: "text", text: "*notices " + target + "'s BonziBulge™*", say: "notices " + target + "s bonzibulge" },
-                            { type: "text", text: "♥ ( 。 O ω O 。 )<br/>owo, wat dis?", say: "oh woah, what diss?" },
+                            { type: "text", text: "Hey, " + target + "!"},
+                            { type: "text", text: "You're Grounded."},
                         ]);
                     },
                 },
@@ -1367,8 +1367,8 @@ var Bonzi = (function () {
 					key: "uwu",
                     value: function (target, data) {
                         this.runSingleEvent([
-                            { type: "text", text: "*notices " + target + "'s BonziBulge™*", say: "notices " + target + "s bonzibulge" },
-                            { type: "text", text: "♥ ( 。 U ω U 。 )<br/>uwu, wat dis? uwu", say: "uwu, what diss?" },
+                            { type: "text", text: "Hey " + target + " guess what?" },
+                            { type: "text", text: "You're a stupid bitch! You're a stupid fucking bitch! I can't believe how dumb you are..." },
                         ]);
                     },
                 },
